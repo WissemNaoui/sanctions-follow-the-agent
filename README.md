@@ -15,6 +15,8 @@ Researcher, Manouba, Tunisia).
 | `out/fig4_seedlevel.csv` | attachability: 40 cells x 50 seeds = 2,000 runs |
 | `out/fig5b_seedlevel.csv` | welfare frontier, matched h = pB: 144 cells x 50 seeds = 7,200 runs |
 | `out/fig6_seedlevel.csv` | robustness sweep: 30 cells x 50 seeds = 1,500 runs |
+| `out/sens_wall_seedlevel.csv` | wall sensitivity to phi and Lambda: 182 cells x 50 seeds = 9,100 runs |
+| `out/fig7_sensitivity.png` | measured vs predicted wall |
 | `out/PROTOCOL.txt` | protocol tag (v3.2); the simulator checks this string |
 | `out/*.png` | figures |
 
@@ -45,7 +47,7 @@ The simulator writes `PROTOCOL.txt` and wipes `out/` when the tag does not
 match, so partial runs cannot be resumed across protocols.
 
 Measured on a Colab CPU runtime: acceptance 6 s, F1 272 s, F3 40 s, F4 35 s,
-F5b 139 s, F6 31 s.
+F5b 139 s, F6 31 s, sensitivity sweep 150 s.
 
 ## Licence
 
