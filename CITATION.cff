@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Sanctions That Follow the Agent: Attachment, Persistence, and the Welfare Cost of Deterrence in Open Multi-Agent Systems"
+type: software
+authors:
+  - family-names: Naoui
+    given-names: Wissem
+    affiliation: "Independent Researcher, Manouba, Tunisia"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/YOUR-HANDLE/sanctions-follow-the-agent"
