@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Naoui
     given-names: Wissem
+    orcid: "https://orcid.org/0009-0005-1370-6103"
     affiliation: "Independent Researcher, Manouba, Tunisia"
 version: 1.0.0
 date-released: 2026-12-20

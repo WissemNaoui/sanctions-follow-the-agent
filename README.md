@@ -16,7 +16,7 @@ Researcher, Manouba, Tunisia).
 | `out/fig5b_seedlevel.csv` | welfare frontier, matched h = pB: 144 cells x 50 seeds = 7,200 runs |
 | `out/fig6_seedlevel.csv` | robustness sweep: 30 cells x 50 seeds = 1,500 runs |
 | `out/sens_wall_seedlevel.csv` | wall sensitivity to phi and Lambda: 182 cells x 50 seeds = 9,100 runs |
-| `out/fig7_sensitivity.png` | measured vs predicted wall |
+| `out/figS1_wall_sensitivity.png` | measured vs predicted wall |
 | `out/PROTOCOL.txt` | protocol tag (v3.2); the simulator checks this string |
 | `out/*.png` | figures |
 
